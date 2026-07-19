@@ -1,0 +1,5 @@
+ID,Type,Amount,Category,Description
+2,expense,200.0,Food,food
+3,expense,200.0,Food,pizza
+4,expense,400.0,Other,burger
+5,income,20000.0,Other,salary
